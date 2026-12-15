@@ -1,0 +1,282 @@
+{
+  "n_files": 55,
+  "total_bytes": 1149806143,
+  "total_mb": 1149.81,
+  "files": [
+    {
+      "rel_path": "DATA_MANIFEST.json",
+      "size_bytes": 5535,
+      "sha256": "700171e4e74cca608ebef1ef4b186fbc3601eb6be608a498f9a1149b8b0b216e"
+    },
+    {
+      "rel_path": "SHA256SUMS.txt",
+      "size_bytes": 1201,
+      "sha256": "94cef37f710fb5c4fb77b0f64f6fe32cd6826775cfc40e020f17d88335d65f26"
+    },
+    {
+      "rel_path": "panels/cbio_panel_FMI-T5a.json",
+      "size_bytes": 23644,
+      "sha256": "bc813591018c974b1995657c92b0bbba41608cb90f0a6144c7be3e6427bc107f"
+    },
+    {
+      "rel_path": "panels/cbio_panel_IMPACT341.json",
+      "size_bytes": 25016,
+      "sha256": "e138443ff2267c0f2961499513d6824eef6259404436f934940fc37c366d49bd"
+    },
+    {
+      "rel_path": "panels/cbio_panel_IMPACT410.json",
+      "size_bytes": 30049,
+      "sha256": "05cbbf604bab6b30ea196b518ad4656f59f062eb389adb4335fecd33c2dbbeae"
+    },
+    {
+      "rel_path": "panels/cbio_panel_IMPACT468.json",
+      "size_bytes": 34377,
+      "sha256": "10b36474861e81c5c5487a206debd80ecf46cb48482b39275c792a840f992ce8"
+    },
+    {
+      "rel_path": "panels/cbio_panel_IMPACT505.json",
+      "size_bytes": 37021,
+      "sha256": "d8579b592f19a3ade57da61059bcad9ce70cc12d45ded5bee9693ca9473936b1"
+    },
+    {
+      "rel_path": "panels/cbio_panel_pan_origimed_2020_panel.json",
+      "size_bytes": 32921,
+      "sha256": "c6cc14e407a46038f363494ab9889a61cd180470b065c8d93290771da97b5f93"
+    },
+    {
+      "rel_path": "panels/ucladx_cancer_genes_review.txt",
+      "size_bytes": 352270,
+      "sha256": "c51991ffae50decb20ccaaac660f7cb0a62d6b3ed8564bc6810a3aa17d312066"
+    },
+    {
+      "rel_path": "panels/zenodo_13757994_TSO500_GeneList_DNA.csv",
+      "size_bytes": 3634,
+      "sha256": "511dd86fdbf1d88729ce1dc24ea709196ec749a7cabf07d9b343fa9325a7815f"
+    },
+    {
+      "rel_path": "panels/zenodo_13757994_TSO500_GeneList_RNA.csv",
+      "size_bytes": 353,
+      "sha256": "22480094dc80e526b5e9c266e823e72e4999eab6b0bb8eab9bee6b62fd1d335d"
+    },
+    {
+      "rel_path": "primary/eas7_independent_wes_wgs_clinical.tsv",
+      "size_bytes": 700882,
+      "sha256": "1c4e6ec53350f764ff2634977ef612ca4cf341566f725626ae47fb8c71fda906"
+    },
+    {
+      "rel_path": "primary/eas7_mafs/brca_smc_2018_data_mutations.txt",
+      "size_bytes": 1530137,
+      "sha256": "ad26bc9e8b70968d259c18aad8c1af2fb985d015cce8acc5a01e7d644fdab154"
+    },
+    {
+      "rel_path": "primary/eas7_mafs/coadread_cass_2020_data_mutations.txt",
+      "size_bytes": 15386519,
+      "sha256": "ffea0345244b196714b374c8a50054bc3d52d44a607d8cc5f7f1a812477071b5"
+    },
+    {
+      "rel_path": "primary/eas7_mafs/escc_icgc_data_mutations.txt",
+      "size_bytes": 8266419,
+      "sha256": "f20db0ac6e878d418daad450bfee17c791957a8fe1c96bd1cdd68a5e4c0cf904"
+    },
+    {
+      "rel_path": "primary/eas7_mafs/hcc_clca_2024_data_mutations.txt",
+      "size_bytes": 58927371,
+      "sha256": "a3bf6d358cf6b5234bcb1cf24961311343e0ec0096048eb9a7750db2402375b4"
+    },
+    {
+      "rel_path": "primary/eas7_mafs/lihc_amc_prv_data_mutations.txt",
+      "size_bytes": 32378033,
+      "sha256": "cd179998c4a40c3652ecb1501ea6db890546d233693aa15c2294b4a6a4788c98"
+    },
+    {
+      "rel_path": "primary/eas7_mafs/luad_oncosg_2020_data_mutations.txt",
+      "size_bytes": 14647307,
+      "sha256": "25270f1df3ade0180655673c6a4503b055c059c177a4658e50a6114c0e27612c"
+    },
+    {
+      "rel_path": "primary/eas7_mafs/stad_oncosg_2018_data_mutations.txt",
+      "size_bytes": 179109261,
+      "sha256": "d7c51baaeb7e2fc18e564fea0534843c98a95bf71d5e6a354cccd82dfbc97778"
+    },
+    {
+      "rel_path": "primary/msk50k_data_clinical_patient.txt",
+      "size_bytes": 3377930,
+      "sha256": "c2a66b139218aef49c4002e34be0227fb14a4d5b18ca06353b3f46c2c980bc64"
+    },
+    {
+      "rel_path": "primary/msk50k_data_clinical_sample.txt",
+      "size_bytes": 9864808,
+      "sha256": "be4c038ae4ec38f0c65d047800d4927ec85d4a40e3a071afd1ed3e99854adb4d"
+    },
+    {
+      "rel_path": "primary/msk50k_data_cna.txt",
+      "size_bytes": 17053011,
+      "sha256": "4a5b4da6357973c2ce806fd1e04ecd2416fb56b0793abaea02adf5f5ace34417"
+    },
+    {
+      "rel_path": "primary/msk50k_data_fusions.txt",
+      "size_bytes": 8868039,
+      "sha256": "8340f39d98e99bfd9fda2981332d71912e374800e9c51241f4d0f31f8fb69c7d"
+    },
+    {
+      "rel_path": "primary/msk50k_data_mutations_ccf.maf.txt",
+      "size_bytes": 620354633,
+      "sha256": "9798bbc74000f54989f0cb92272525f90e8b8606a61bf1b9ceeba949e53ce3ac"
+    },
+    {
+      "rel_path": "primary/msk_chord_data_clinical_patient.txt",
+      "size_bytes": 4076821,
+      "sha256": "dcf83b7eef711def937f968189493ad0ce8ee8b9512a901733d7d27f11228b0c"
+    },
+    {
+      "rel_path": "primary/msk_chord_data_clinical_sample.txt",
+      "size_bytes": 6775596,
+      "sha256": "a0ef977eee6fabde26521b74f7a7d23c8b388678a1618a6a98555aad50bb2c7c"
+    },
+    {
+      "rel_path": "primary/msk_chord_data_timeline_diagnosis.txt",
+      "size_bytes": 4405250,
+      "sha256": "8f04ec6bf6d066bee2ad438bd083a59705c0b08ac4de1c7d89c090c1d598c780"
+    },
+    {
+      "rel_path": "primary/msk_chord_data_timeline_mmr.txt",
+      "size_bytes": 222987,
+      "sha256": "e788fa36b474f3d8dffa7e587d7f9a9abe5fabdda165bf88f10932dbe4d69414"
+    },
+    {
+      "rel_path": "primary/msk_chord_data_timeline_pdl1.txt",
+      "size_bytes": 301593,
+      "sha256": "354242b43e7a22a18a5ad5d9aaa4dd4ef6644fcaab8e6633879790b02042b97a"
+    },
+    {
+      "rel_path": "primary/msk_chord_data_timeline_progression.txt",
+      "size_bytes": 25417957,
+      "sha256": "fc13e24bd2dbed0d09e4b2b4620be7e129a1ec65dd7b455172ea2b0d1b5d2c95"
+    },
+    {
+      "rel_path": "primary/msk_chord_data_timeline_specimen.txt",
+      "size_bytes": 1076944,
+      "sha256": "4e38461a969314428fee1c7dd9b6885a6b3df69c73ab1f59a805a68640d8e273"
+    },
+    {
+      "rel_path": "primary/msk_chord_data_timeline_treatment.txt",
+      "size_bytes": 7137450,
+      "sha256": "d9e8198ead2d788cd74be80ffc3f8677d02d76d3e8101dd90bc53f69e4fc2329"
+    },
+    {
+      "rel_path": "primary/pan_origimed_2020_clinical_patient.txt",
+      "size_bytes": 457312,
+      "sha256": "d31c952a4a7e61bca5c507b2a1a581a5131ff9523a38f5e1ccfd0400018907f0"
+    },
+    {
+      "rel_path": "primary/pan_origimed_2020_clinical_sample.txt",
+      "size_bytes": 1221352,
+      "sha256": "c835c97b558dc3c13635940254255d5fc4cf48365c9f7aac32d880e4de82b8a1"
+    },
+    {
+      "rel_path": "primary/pan_origimed_2020_data_cna.txt",
+      "size_bytes": 8171576,
+      "sha256": "f90f341c82485f775c9225062b60a6cfb102e7931253f5c0fadfc00555ae8922"
+    },
+    {
+      "rel_path": "primary/pan_origimed_2020_data_mutations.txt",
+      "size_bytes": 24115224,
+      "sha256": "353c2b5328da4645f97032b0002d2a60af14e60fad919d34566c9c5933c4e45c"
+    },
+    {
+      "rel_path": "primary/pan_origimed_2020_data_sv.txt",
+      "size_bytes": 266869,
+      "sha256": "0d8b0abee7e7dd6971dc3308257b4a6883d9e0be633bac2ddee2ceaa933c1413"
+    },
+    {
+      "rel_path": "validation/MANE.GRCh38.v1.5.ensembl_genomic.gff.gz",
+      "size_bytes": 10349746,
+      "sha256": "69089bbc84d1d3c3ce31c2ed3f85b6c3169fb8836d092a082623c59a43fd22ef"
+    },
+    {
+      "rel_path": "validation/TCGA-CDR-SupplementalTableS1.xlsx",
+      "size_bytes": 2945129,
+      "sha256": "ea594c0fbb6731477c7ac511fab449ca9c38b0d42d269591ed9f5c4090e75a5a"
+    },
+    {
+      "rel_path": "validation/civic_levelA_predictive_accepted.json",
+      "size_bytes": 69701,
+      "sha256": "de155c73fae3ffd5419bbe53ace2dd71896479583441304e3aa978e119685039"
+    },
+    {
+      "rel_path": "validation/gnomad_full_825genes_v41_v21_cache.jsonl",
+      "size_bytes": 2012993,
+      "sha256": "41458529fde672cb44874e09d8ffbac4394995028b587b53831969f80dcc49ea"
+    },
+    {
+      "rel_path": "validation/gnomad_pass_clean_120genes.jsonl",
+      "size_bytes": 1064763,
+      "sha256": "bb6536f049ddf0cbdbacd6778219e738d368926df394a9ec9b3b035e794c5c61"
+    },
+    {
+      "rel_path": "validation/gnomad_v41_panel_8genes_af_pilot.json",
+      "size_bytes": 3518,
+      "sha256": "eb80260d816cde4f289ad798130c8a6740f787457da8f1ca54bb2cf91161a9f9"
+    },
+    {
+      "rel_path": "validation/gnomad_v41_vs_v211_mane_825genes_exact.json",
+      "size_bytes": 2586281,
+      "sha256": "67c43d38e53df0c7399278bac3059ca1de06e158e377dca1fea3a92ed86dd26f"
+    },
+    {
+      "rel_path": "validation/mc3.v0.2.8.PUBLIC.xena.gz",
+      "size_bytes": 64540936,
+      "sha256": "50f6301defc8468fb4bdb7407236d75545edaade3bb73778da3c4bb954485cc6"
+    },
+    {
+      "rel_path": "validation/non_msk_5cohorts_clinical.tsv",
+      "size_bytes": 448275,
+      "sha256": "18943c2ebc74684e62078921c17469657d133042e711937c3c71ec31f2d346a6"
+    },
+    {
+      "rel_path": "validation/oncokb_allCuratedGenes.json",
+      "size_bytes": 1969768,
+      "sha256": "fa4236d2d2580cdc0fb8c728a914da2c4f0de39262c2f3bcf0e43bc3b6d107de"
+    },
+    {
+      "rel_path": "validation/oncokb_api_info.json",
+      "size_bytes": 6310,
+      "sha256": "bab59b2e5f1691571752cc446072dad12ba5ee1d3f8980c9851de1895572b3dc"
+    },
+    {
+      "rel_path": "validation/oncokb_cancerGeneList.json",
+      "size_bytes": 467602,
+      "sha256": "140ff34139cccdd1cec912ed1441bc6ee00eafcac67ec9105243bcab29fb4827"
+    },
+    {
+      "rel_path": "validation/pcawg_data_clinical_sample.txt",
+      "size_bytes": 799762,
+      "sha256": "d663c8309db3b857bced754e1564976e9f6e82ccb3b3e868701ced4a70058e2f"
+    },
+    {
+      "rel_path": "validation/tcga_admixture_by_sample.txt",
+      "size_bytes": 912567,
+      "sha256": "ddd90a8db1bae5a8819807edebacccc6a7670e6f5dcb813be527fc438867b51e"
+    },
+    {
+      "rel_path": "validation/tcga_pancan_32studies_clinical.tsv",
+      "size_bytes": 1592579,
+      "sha256": "b4c4e84af4498710f6dce927df54151c8539e352097dcbe5fef4c8545a77e2ca"
+    },
+    {
+      "rel_path": "validation/tcga_pancan_32studies_metadata.json",
+      "size_bytes": 107514,
+      "sha256": "ffd80f7023e2c39082ea3e6ed67540ab5701507f9901296b87a012a73be701b7"
+    },
+    {
+      "rel_path": "validation/tcga_ucsf_ancestry_calls.csv",
+      "size_bytes": 1933183,
+      "sha256": "8e7b1f92c3d957ac9ab04e40fe731120ffa05328352126afe2ae89641f65fdb9"
+    },
+    {
+      "rel_path": "validation/tcga_washu_ancestry_calls.tsv",
+      "size_bytes": 3338214,
+      "sha256": "fc07917075c7ad2295884ad84179611935d0f596051cab2ea866bf71fcbdc758"
+    }
+  ]
+}

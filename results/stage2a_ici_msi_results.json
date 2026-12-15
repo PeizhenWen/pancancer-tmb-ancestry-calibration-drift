@@ -1,0 +1,2187 @@
+{
+  "msi_cross_ancestry_audit": {
+    "scope_note": "MSI-H cross-ancestry evaluation restricted exclusively to MSI-annotated cohorts (MSK-50K and TCGA PanCanAtlas); China OrigiMed lacks MSI fields and is strictly excluded.",
+    "msk50k": {
+      "total_tumors": 54331,
+      "msi_type_distribution": {
+        "Stable": 45896,
+        "Do not report": 4149,
+        "Indeterminate": 2275,
+        "Instable": 1343,
+        "nan": 668
+      },
+      "n_evaluable_specimens": 47239,
+      "n_evaluable": 42649,
+      "n_msi_h_total": 1241,
+      "msi_h_overall_pct": 2.91,
+      "by_ancestry": {
+        "ADMIX_OTHER": {
+          "n_evaluable": 4695,
+          "n_msi_h": 140,
+          "msi_h_pct": 2.98,
+          "tmb_ge10_among_msih_pct": 97.86,
+          "tmb_ge10_among_mss_pct": 6.72
+        },
+        "AFR": {
+          "n_evaluable": 2028,
+          "n_msi_h": 53,
+          "msi_h_pct": 2.61,
+          "tmb_ge10_among_msih_pct": 94.34,
+          "tmb_ge10_among_mss_pct": 8.0
+        },
+        "ASJ-EUR": {
+          "n_evaluable": 6706,
+          "n_msi_h": 181,
+          "msi_h_pct": 2.7,
+          "tmb_ge10_among_msih_pct": 99.45,
+          "tmb_ge10_among_mss_pct": 11.16
+        },
+        "EAS": {
+          "n_evaluable": 2425,
+          "n_msi_h": 51,
+          "msi_h_pct": 2.1,
+          "tmb_ge10_among_msih_pct": 94.12,
+          "tmb_ge10_among_mss_pct": 6.28
+        },
+        "NAM": {
+          "n_evaluable": 159,
+          "n_msi_h": 6,
+          "msi_h_pct": 3.77,
+          "tmb_ge10_among_msih_pct": 100.0,
+          "tmb_ge10_among_mss_pct": 1.96
+        },
+        "SAS": {
+          "n_evaluable": 793,
+          "n_msi_h": 24,
+          "msi_h_pct": 3.03,
+          "tmb_ge10_among_msih_pct": 100.0,
+          "tmb_ge10_among_mss_pct": 5.59
+        },
+        "Unknown": {
+          "n_evaluable": 213,
+          "n_msi_h": 4,
+          "msi_h_pct": 1.88,
+          "tmb_ge10_among_msih_pct": 75.0,
+          "tmb_ge10_among_mss_pct": 14.35
+        },
+        "nonASJ-EUR": {
+          "n_evaluable": 25630,
+          "n_msi_h": 782,
+          "msi_h_pct": 3.05,
+          "tmb_ge10_among_msih_pct": 98.98,
+          "tmb_ge10_among_mss_pct": 12.98
+        }
+      },
+      "adjusted_or_vs_nonASJ_EUR": {
+        "ASJ-EUR": {
+          "or": 0.925,
+          "ci_low": 0.778,
+          "ci_high": 1.1,
+          "p_value": 0.37654
+        },
+        "EAS": {
+          "or": 0.602,
+          "ci_low": 0.447,
+          "ci_high": 0.811,
+          "p_value": 0.00086
+        },
+        "AFR": {
+          "or": 0.607,
+          "ci_low": 0.451,
+          "ci_high": 0.816,
+          "p_value": 0.00093
+        },
+        "SAS": {
+          "or": 0.905,
+          "ci_low": 0.583,
+          "ci_high": 1.404,
+          "p_value": 0.65574
+        },
+        "ADMIX_OTHER": {
+          "or": 0.902,
+          "ci_low": 0.743,
+          "ci_high": 1.094,
+          "p_value": 0.29488
+        },
+        "NAM": {
+          "or": 1.451,
+          "ci_low": 0.607,
+          "ci_high": 3.47,
+          "p_value": 0.4023
+        }
+      },
+      "by_major_cancer_and_ancestry": {
+        "Colorectal Cancer": {
+          "nonASJ-EUR": {
+            "n": 2932,
+            "n_msi_h": 327,
+            "msi_h_pct": 11.15
+          },
+          "ASJ-EUR": {
+            "n": 562,
+            "n_msi_h": 77,
+            "msi_h_pct": 13.7
+          },
+          "EAS": {
+            "n": 318,
+            "n_msi_h": 14,
+            "msi_h_pct": 4.4
+          },
+          "AFR": {
+            "n": 262,
+            "n_msi_h": 15,
+            "msi_h_pct": 5.73
+          },
+          "SAS": {
+            "n": 93,
+            "n_msi_h": 9,
+            "msi_h_pct": 9.68
+          }
+        },
+        "Endometrial Cancer": {
+          "nonASJ-EUR": {
+            "n": 1134,
+            "n_msi_h": 211,
+            "msi_h_pct": 18.61
+          },
+          "ASJ-EUR": {
+            "n": 374,
+            "n_msi_h": 58,
+            "msi_h_pct": 15.51
+          },
+          "EAS": {
+            "n": 128,
+            "n_msi_h": 15,
+            "msi_h_pct": 11.72
+          },
+          "AFR": {
+            "n": 189,
+            "n_msi_h": 17,
+            "msi_h_pct": 8.99
+          },
+          "SAS": {
+            "n": 44,
+            "n_msi_h": 9,
+            "msi_h_pct": 20.45
+          }
+        },
+        "Esophagogastric Cancer": {
+          "nonASJ-EUR": {
+            "n": 930,
+            "n_msi_h": 59,
+            "msi_h_pct": 6.34
+          },
+          "ASJ-EUR": {
+            "n": 210,
+            "n_msi_h": 10,
+            "msi_h_pct": 4.76
+          },
+          "EAS": {
+            "n": 112,
+            "n_msi_h": 6,
+            "msi_h_pct": 5.36
+          },
+          "AFR": {
+            "n": 50,
+            "n_msi_h": 4,
+            "msi_h_pct": 8.0
+          },
+          "SAS": {
+            "n": 32,
+            "n_msi_h": 2,
+            "msi_h_pct": 6.25
+          }
+        },
+        "Prostate Cancer": {
+          "nonASJ-EUR": {
+            "n": 1593,
+            "n_msi_h": 32,
+            "msi_h_pct": 2.01
+          },
+          "ASJ-EUR": {
+            "n": 449,
+            "n_msi_h": 10,
+            "msi_h_pct": 2.23
+          },
+          "EAS": {
+            "n": 47,
+            "n_msi_h": 4,
+            "msi_h_pct": 8.51
+          },
+          "AFR": {
+            "n": 173,
+            "n_msi_h": 5,
+            "msi_h_pct": 2.89
+          },
+          "SAS": {
+            "n": 32,
+            "n_msi_h": 0,
+            "msi_h_pct": 0.0
+          }
+        },
+        "Non-Small Cell Lung Cancer": {
+          "nonASJ-EUR": {
+            "n": 3417,
+            "n_msi_h": 13,
+            "msi_h_pct": 0.38
+          },
+          "ASJ-EUR": {
+            "n": 1056,
+            "n_msi_h": 2,
+            "msi_h_pct": 0.19
+          },
+          "EAS": {
+            "n": 463,
+            "n_msi_h": 1,
+            "msi_h_pct": 0.22
+          },
+          "AFR": {
+            "n": 208,
+            "n_msi_h": 0,
+            "msi_h_pct": 0.0
+          },
+          "SAS": {
+            "n": 74,
+            "n_msi_h": 0,
+            "msi_h_pct": 0.0
+          }
+        },
+        "Breast Cancer": {
+          "nonASJ-EUR": {
+            "n": 2757,
+            "n_msi_h": 3,
+            "msi_h_pct": 0.11
+          },
+          "ASJ-EUR": {
+            "n": 621,
+            "n_msi_h": 0,
+            "msi_h_pct": 0.0
+          },
+          "EAS": {
+            "n": 250,
+            "n_msi_h": 2,
+            "msi_h_pct": 0.8
+          },
+          "AFR": {
+            "n": 342,
+            "n_msi_h": 2,
+            "msi_h_pct": 0.58
+          },
+          "SAS": {
+            "n": 107,
+            "n_msi_h": 0,
+            "msi_h_pct": 0.0
+          }
+        }
+      }
+    },
+    "tcga": {
+      "total_samples": 10967,
+      "n_evaluable_msi_and_ancestry": 9505,
+      "n_msi_h_ge3_5": 406,
+      "msi_h_ge3_5_pct": 4.27,
+      "n_msi_h_ge10": 288,
+      "by_ancestry": {
+        "ADMIX": {
+          "n_evaluable": 998,
+          "n_msi_h_35": 41,
+          "msi_h_35_pct": 4.11,
+          "n_msi_h_10": 27,
+          "msi_h_10_pct": 2.71,
+          "tmb_ge10_pct": 10.62
+        },
+        "AFR": {
+          "n_evaluable": 462,
+          "n_msi_h_35": 26,
+          "msi_h_35_pct": 5.63,
+          "n_msi_h_10": 17,
+          "msi_h_10_pct": 3.68,
+          "tmb_ge10_pct": 8.23
+        },
+        "AMR": {
+          "n_evaluable": 6,
+          "n_msi_h_35": 0,
+          "msi_h_35_pct": 0.0,
+          "n_msi_h_10": 0,
+          "msi_h_10_pct": 0.0,
+          "tmb_ge10_pct": 0.0
+        },
+        "EAS": {
+          "n_evaluable": 590,
+          "n_msi_h_35": 25,
+          "msi_h_35_pct": 4.24,
+          "n_msi_h_10": 20,
+          "msi_h_10_pct": 3.39,
+          "tmb_ge10_pct": 9.49
+        },
+        "EUR": {
+          "n_evaluable": 7422,
+          "n_msi_h_35": 314,
+          "msi_h_35_pct": 4.23,
+          "n_msi_h_10": 224,
+          "msi_h_10_pct": 3.02,
+          "tmb_ge10_pct": 10.97
+        },
+        "SAS": {
+          "n_evaluable": 27,
+          "n_msi_h_35": 0,
+          "msi_h_35_pct": 0.0,
+          "n_msi_h_10": 0,
+          "msi_h_10_pct": 0.0,
+          "tmb_ge10_pct": 0.0
+        }
+      },
+      "adjusted_or_vs_EUR": {
+        "EAS": {
+          "or": 0.768,
+          "ci_low": 0.482,
+          "ci_high": 1.223,
+          "p_value": 0.2654
+        },
+        "AFR": {
+          "or": 0.817,
+          "ci_low": 0.508,
+          "ci_high": 1.315,
+          "p_value": 0.40599
+        },
+        "ADMIX": {
+          "or": 0.767,
+          "ci_low": 0.525,
+          "ci_high": 1.12,
+          "p_value": 0.16966
+        }
+      }
+    }
+  },
+  "track_a_msk50k_chord_ici": {
+    "n_linked_total": 19567,
+    "n_ici_evaluable": 2635,
+    "n_ici_events": 1906,
+    "n_ici_left_truncated": 583,
+    "n_ici_prospective": 2052,
+    "n_non_ici_sys_evaluable": 4816,
+    "n_non_ici_sys_events": 2197,
+    "target_trial": {
+      "estimand": "pretreatment_first_regimen",
+      "eligibility": "Sequencing on or before the first systemic regimen. The treated strategy is a checkpoint inhibitor in that first regimen. The comparator is any other first systemic regimen, with later crossover retained in the original arm.",
+      "n_total": 5368,
+      "n_ici_first": 552,
+      "n_comparator_first": 4816,
+      "n_events": 2579,
+      "stage_covariate": "omitted_highest_recorded_stage"
+    },
+    "ici_ancestry_counts": {
+      "nonASJ-EUR": 1636,
+      "ASJ-EUR": 419,
+      "ADMIX_OTHER": 243,
+      "EAS": 155,
+      "AFR": 117,
+      "SAS": 33,
+      "Unknown": 25,
+      "NAM": 7
+    },
+    "ici_cancer_counts": {
+      "Non-Small Cell Lung Cancer": 2103,
+      "Breast Cancer": 183,
+      "Colorectal Cancer": 183,
+      "Prostate Cancer": 113,
+      "Pancreatic Cancer": 53
+    },
+    "thresholds_by_cancer_ancestry": [
+      {
+        "cancer_type": "Breast Cancer",
+        "tumor_q80": 5.9,
+        "EUR_q80": 6.14,
+        "EAS_q80": 5.9,
+        "AFR_q80": 5.8,
+        "SAS_q80": 5.9,
+        "ADMIX_OTHER_q80": 5.27
+      },
+      {
+        "cancer_type": "Colorectal Cancer",
+        "tumor_q80": 9.1,
+        "EUR_q80": 9.65,
+        "EAS_q80": 7.9,
+        "AFR_q80": 8.78,
+        "SAS_q80": 8.66,
+        "ADMIX_OTHER_q80": 8.84
+      },
+      {
+        "cancer_type": "Non-Small Cell Lung Cancer",
+        "tumor_q80": 9.84,
+        "EUR_q80": 10.53,
+        "EAS_q80": 6.14,
+        "AFR_q80": 10.24,
+        "SAS_q80": 5.45,
+        "ADMIX_OTHER_q80": 8.85
+      },
+      {
+        "cancer_type": "Pancreatic Cancer",
+        "tumor_q80": 5.27,
+        "EUR_q80": 5.27,
+        "EAS_q80": 5.27,
+        "AFR_q80": 4.9,
+        "SAS_q80": 5.27,
+        "ADMIX_OTHER_q80": 4.39
+      },
+      {
+        "cancer_type": "Prostate Cancer",
+        "tumor_q80": 4.39,
+        "EUR_q80": 4.1,
+        "EAS_q80": 4.12,
+        "AFR_q80": 4.39,
+        "SAS_q80": 3.6,
+        "ADMIX_OTHER_q80": 4.39
+      }
+    ],
+    "ici_cox_adjusted": {
+      "fixed_10": {
+        "n": 2635,
+        "events": 1906,
+        "n_exposed": 908,
+        "hr": 0.6656,
+        "ci_low": 0.5997,
+        "ci_high": 0.7387,
+        "p_value": 0.0,
+        "log_hr": -0.40713,
+        "se_log_hr": 0.05318,
+        "c_index": 0.6004
+      },
+      "tumor_calibrated": {
+        "n": 2635,
+        "events": 1906,
+        "n_exposed": 1000,
+        "hr": 0.6756,
+        "ci_low": 0.6111,
+        "ci_high": 0.7469,
+        "p_value": 0.0,
+        "log_hr": -0.39218,
+        "se_log_hr": 0.0512,
+        "c_index": 0.6003
+      },
+      "tumor_ancestry_calibrated": {
+        "n": 2635,
+        "events": 1906,
+        "n_exposed": 1018,
+        "hr": 0.6848,
+        "ci_low": 0.6201,
+        "ci_high": 0.7563,
+        "p_value": 0.0,
+        "log_hr": -0.37861,
+        "se_log_hr": 0.05066,
+        "c_index": 0.5998
+      }
+    },
+    "non_ici_cox_adjusted": {
+      "fixed_10": {
+        "n": 4816,
+        "events": 2197,
+        "n_exposed": 554,
+        "hr": 1.0207,
+        "ci_low": 0.896,
+        "ci_high": 1.1628,
+        "p_value": 0.75789,
+        "log_hr": 0.0205,
+        "se_log_hr": 0.06651,
+        "c_index": 0.7025
+      },
+      "tumor_calibrated": {
+        "n": 4816,
+        "events": 2197,
+        "n_exposed": 866,
+        "hr": 1.1463,
+        "ci_low": 1.0314,
+        "ci_high": 1.274,
+        "p_value": 0.011295,
+        "log_hr": 0.13652,
+        "se_log_hr": 0.05389,
+        "c_index": 0.7032
+      },
+      "tumor_ancestry_calibrated": {
+        "n": 4816,
+        "events": 2197,
+        "n_exposed": 899,
+        "hr": 1.1675,
+        "ci_low": 1.0527,
+        "ci_high": 1.2948,
+        "p_value": 0.003364,
+        "log_hr": 0.15486,
+        "se_log_hr": 0.05281,
+        "c_index": 0.7035
+      }
+    },
+    "treatment_by_tmb_interaction_rhr": {
+      "fixed_10": {
+        "estimand": "pretreatment_first_regimen_target_trial",
+        "rhr_interaction": 0.6848,
+        "rhr_ci_low": 0.5339,
+        "rhr_ci_high": 0.8784,
+        "p_interaction": 0.002871,
+        "n_pooled": 5368,
+        "events_pooled": 2579,
+        "rhr_overlap_weighted": 0.7623,
+        "rhr_overlap_weighted_ci_low": 0.5816,
+        "rhr_overlap_weighted_ci_high": 0.9991,
+        "p_overlap_weighted": 0.049204,
+        "rhr_overlap_weighted_marginal": 0.7431,
+        "rhr_overlap_weighted_marginal_ci_low": 0.5649,
+        "rhr_overlap_weighted_marginal_ci_high": 0.9773,
+        "p_overlap_weighted_marginal": 0.033684,
+        "s12_risk_difference": {
+          "ici": {
+            "n_high": 195,
+            "n_low": 357,
+            "s12_high": 0.6439,
+            "s12_low": 0.5639,
+            "risk_diff": 0.08
+          },
+          "comparator": {
+            "n_high": 554,
+            "n_low": 4262,
+            "s12_high": 0.7371,
+            "s12_low": 0.8294,
+            "risk_diff": -0.0924
+          },
+          "interaction_risk_diff": 0.1724
+        },
+        "interaction_risk_diff_boot_ci": [
+          0.0789,
+          0.2646
+        ],
+        "s12_risk_difference_overlap_weighted": {
+          "ici": {
+            "s12_high": 0.6514,
+            "s12_low": 0.5637,
+            "risk_diff": 0.0877
+          },
+          "comparator": {
+            "s12_high": 0.7222,
+            "s12_low": 0.7481,
+            "risk_diff": -0.0259
+          },
+          "interaction_risk_diff": 0.1136
+        },
+        "interaction_risk_diff_ow_boot_ci": [
+          0.0191,
+          0.2082
+        ]
+      },
+      "tumor_calibrated": {
+        "estimand": "pretreatment_first_regimen_target_trial",
+        "rhr_interaction": 0.632,
+        "rhr_ci_low": 0.4993,
+        "rhr_ci_high": 0.8,
+        "p_interaction": 0.000136,
+        "n_pooled": 5368,
+        "events_pooled": 2579,
+        "rhr_overlap_weighted": 0.7786,
+        "rhr_overlap_weighted_ci_low": 0.5973,
+        "rhr_overlap_weighted_ci_high": 1.0149,
+        "p_overlap_weighted": 0.064223,
+        "rhr_overlap_weighted_marginal": 0.7678,
+        "rhr_overlap_weighted_marginal_ci_low": 0.587,
+        "rhr_overlap_weighted_marginal_ci_high": 1.0044,
+        "p_overlap_weighted_marginal": 0.05384,
+        "s12_risk_difference": {
+          "ici": {
+            "n_high": 201,
+            "n_low": 351,
+            "s12_high": 0.6445,
+            "s12_low": 0.5621,
+            "risk_diff": 0.0824
+          },
+          "comparator": {
+            "n_high": 866,
+            "n_low": 3950,
+            "s12_high": 0.7449,
+            "s12_low": 0.8349,
+            "risk_diff": -0.0901
+          },
+          "interaction_risk_diff": 0.1725
+        },
+        "interaction_risk_diff_boot_ci": [
+          0.0924,
+          0.2552
+        ],
+        "s12_risk_difference_overlap_weighted": {
+          "ici": {
+            "s12_high": 0.6515,
+            "s12_low": 0.562,
+            "risk_diff": 0.0895
+          },
+          "comparator": {
+            "s12_high": 0.7243,
+            "s12_low": 0.7478,
+            "risk_diff": -0.0235
+          },
+          "interaction_risk_diff": 0.113
+        },
+        "interaction_risk_diff_ow_boot_ci": [
+          0.0175,
+          0.2036
+        ]
+      },
+      "tumor_ancestry_calibrated": {
+        "estimand": "pretreatment_first_regimen_target_trial",
+        "rhr_interaction": 0.6384,
+        "rhr_ci_low": 0.5061,
+        "rhr_ci_high": 0.8052,
+        "p_interaction": 0.000151,
+        "n_pooled": 5368,
+        "events_pooled": 2579,
+        "rhr_overlap_weighted": 0.7989,
+        "rhr_overlap_weighted_ci_low": 0.6142,
+        "rhr_overlap_weighted_ci_high": 1.0392,
+        "p_overlap_weighted": 0.094315,
+        "rhr_overlap_weighted_marginal": 0.7953,
+        "rhr_overlap_weighted_marginal_ci_low": 0.6095,
+        "rhr_overlap_weighted_marginal_ci_high": 1.0376,
+        "p_overlap_weighted_marginal": 0.091424,
+        "s12_risk_difference": {
+          "ici": {
+            "n_high": 210,
+            "n_low": 342,
+            "s12_high": 0.6409,
+            "s12_low": 0.5621,
+            "risk_diff": 0.0788
+          },
+          "comparator": {
+            "n_high": 899,
+            "n_low": 3917,
+            "s12_high": 0.7415,
+            "s12_low": 0.8364,
+            "risk_diff": -0.0949
+          },
+          "interaction_risk_diff": 0.1737
+        },
+        "interaction_risk_diff_boot_ci": [
+          0.0811,
+          0.252
+        ],
+        "s12_risk_difference_overlap_weighted": {
+          "ici": {
+            "s12_high": 0.6468,
+            "s12_low": 0.5622,
+            "risk_diff": 0.0846
+          },
+          "comparator": {
+            "s12_high": 0.728,
+            "s12_low": 0.7464,
+            "risk_diff": -0.0185
+          },
+          "interaction_risk_diff": 0.1031
+        },
+        "interaction_risk_diff_ow_boot_ci": [
+          0.0053,
+          0.1945
+        ]
+      },
+      "continuous_log1p_tmb": {
+        "estimand": "pretreatment_first_regimen_target_trial_continuous_log1p_tmb",
+        "rhr_interaction": 0.714,
+        "rhr_ci_low": 0.6136,
+        "rhr_ci_high": 0.8308,
+        "p_interaction": 1.3e-05,
+        "rhr_overlap_weighted": 0.778,
+        "rhr_overlap_weighted_ci_low": 0.6613,
+        "rhr_overlap_weighted_ci_high": 0.9153,
+        "p_overlap_weighted": 0.002461
+      }
+    },
+    "by_ancestry": {
+      "EUR": {
+        "n": 2055,
+        "events": 1499,
+        "median_tmb": 7.87,
+        "fixed10_pct": 35.62,
+        "cal_anc_pct": 37.81,
+        "fixed_10": {
+          "n": 2055,
+          "events": 1499,
+          "n_exposed": 732,
+          "hr": 0.6532,
+          "ci_low": 0.5826,
+          "ci_high": 0.7323,
+          "p_value": 0.0,
+          "log_hr": -0.4259,
+          "se_log_hr": 0.05833,
+          "c_index": 0.588
+        },
+        "tumor_ancestry_calibrated": {
+          "n": 2055,
+          "events": 1499,
+          "n_exposed": 777,
+          "hr": 0.6623,
+          "ci_low": 0.5924,
+          "ci_high": 0.7404,
+          "p_value": 0.0,
+          "log_hr": -0.41209,
+          "se_log_hr": 0.05688,
+          "c_index": 0.5884
+        }
+      },
+      "Non-EUR_Combined": {
+        "n": 580,
+        "events": 407,
+        "median_tmb": 6.14,
+        "fixed10_pct": 30.34,
+        "cal_anc_pct": 41.55,
+        "fixed_10": {
+          "n": 580,
+          "events": 407,
+          "n_exposed": 176,
+          "hr": 0.7809,
+          "ci_low": 0.6194,
+          "ci_high": 0.9844,
+          "p_value": 0.036329,
+          "log_hr": -0.24737,
+          "se_log_hr": 0.11817,
+          "c_index": 0.5918
+        },
+        "tumor_ancestry_calibrated": {
+          "n": 580,
+          "events": 407,
+          "n_exposed": 241,
+          "hr": 0.8108,
+          "ci_low": 0.6596,
+          "ci_high": 0.9965,
+          "p_value": 0.046262,
+          "log_hr": -0.20977,
+          "se_log_hr": 0.10525,
+          "c_index": 0.5899
+        }
+      },
+      "EAS": {
+        "n": 155,
+        "events": 108,
+        "median_tmb": 5.27,
+        "fixed10_pct": 20.0,
+        "cal_anc_pct": 40.65,
+        "fixed_10": {
+          "n": 155,
+          "events": 108,
+          "n_exposed": 31,
+          "hr": 0.5876,
+          "ci_low": 0.336,
+          "ci_high": 1.0276,
+          "p_value": 0.062274,
+          "log_hr": -0.53174,
+          "se_log_hr": 0.28521,
+          "c_index": 0.6241
+        },
+        "tumor_ancestry_calibrated": {
+          "n": 155,
+          "events": 108,
+          "n_exposed": 63,
+          "hr": 0.8576,
+          "ci_low": 0.5598,
+          "ci_high": 1.3139,
+          "p_value": 0.48038,
+          "log_hr": -0.15359,
+          "se_log_hr": 0.21764,
+          "c_index": 0.6145
+        }
+      },
+      "AFR": {
+        "n": 117,
+        "events": 81,
+        "median_tmb": 7.9,
+        "fixed10_pct": 43.59,
+        "cal_anc_pct": 48.72,
+        "fixed_10": {
+          "n": 117,
+          "events": 81,
+          "n_exposed": 51,
+          "hr": 0.7777,
+          "ci_low": 0.4745,
+          "ci_high": 1.2746,
+          "p_value": 0.318602,
+          "log_hr": -0.25138,
+          "se_log_hr": 0.25205,
+          "c_index": 0.6353
+        },
+        "tumor_ancestry_calibrated": {
+          "n": 117,
+          "events": 81,
+          "n_exposed": 57,
+          "hr": 0.7652,
+          "ci_low": 0.4788,
+          "ci_high": 1.2229,
+          "p_value": 0.263192,
+          "log_hr": -0.26764,
+          "se_log_hr": 0.23921,
+          "c_index": 0.6363
+        }
+      },
+      "ADMIX_OTHER": {
+        "n": 275,
+        "events": 192,
+        "median_tmb": 6.69,
+        "fixed10_pct": 32.36,
+        "cal_anc_pct": 40.36,
+        "fixed_10": {
+          "n": 275,
+          "events": 192,
+          "n_exposed": 89,
+          "hr": 0.867,
+          "ci_low": 0.6202,
+          "ci_high": 1.212,
+          "p_value": 0.403754,
+          "log_hr": -0.1427,
+          "se_log_hr": 0.17091,
+          "c_index": 0.6087
+        },
+        "tumor_ancestry_calibrated": {
+          "n": 275,
+          "events": 192,
+          "n_exposed": 111,
+          "hr": 0.8023,
+          "ci_low": 0.5911,
+          "ci_high": 1.089,
+          "p_value": 0.157687,
+          "log_hr": -0.22022,
+          "se_log_hr": 0.15587,
+          "c_index": 0.613
+        }
+      },
+      "SAS": {
+        "n": 33,
+        "events": 26,
+        "median_tmb": 4.39,
+        "fixed10_pct": 15.15,
+        "cal_anc_pct": 30.3,
+        "fixed_10": {
+          "n": 33,
+          "events": 26,
+          "n_exposed": 5,
+          "hr": 0.8437,
+          "ci_low": 0.2555,
+          "ci_high": 2.7865,
+          "p_value": 0.780412,
+          "log_hr": -0.16994,
+          "se_log_hr": 0.60957,
+          "c_index": 0.7312
+        },
+        "tumor_ancestry_calibrated": {
+          "n": 33,
+          "events": 26,
+          "n_exposed": 10,
+          "hr": 1.2479,
+          "ci_low": 0.4731,
+          "ci_high": 3.2918,
+          "p_value": 0.654533,
+          "log_hr": 0.22145,
+          "se_log_hr": 0.4949,
+          "c_index": 0.7352
+        }
+      }
+    },
+    "sensitivity_analyses": {
+      "mss_only": {
+        "n": 2126,
+        "events": 1559,
+        "fixed_10": {
+          "n": 2126,
+          "events": 1559,
+          "n_exposed": 647,
+          "hr": 0.673,
+          "ci_low": 0.5997,
+          "ci_high": 0.7552,
+          "p_value": 0.0,
+          "log_hr": -0.39606,
+          "se_log_hr": 0.05885,
+          "c_index": 0.5899
+        },
+        "tumor_ancestry_calibrated": {
+          "n": 2126,
+          "events": 1559,
+          "n_exposed": 737,
+          "hr": 0.7042,
+          "ci_low": 0.6315,
+          "ci_high": 0.7854,
+          "p_value": 0.0,
+          "log_hr": -0.35068,
+          "se_log_hr": 0.05564,
+          "c_index": 0.5878
+        }
+      },
+      "msi_status_called": {
+        "n": 2264,
+        "events": 1608,
+        "fixed_10": {
+          "n": 2264,
+          "events": 1608,
+          "n_exposed": 785,
+          "hr": 0.669,
+          "ci_low": 0.5963,
+          "ci_high": 0.7506,
+          "p_value": 0.0,
+          "log_hr": -0.40193,
+          "se_log_hr": 0.05869,
+          "c_index": 0.601
+        },
+        "tumor_ancestry_calibrated": {
+          "n": 2264,
+          "events": 1608,
+          "n_exposed": 875,
+          "hr": 0.6999,
+          "ci_low": 0.6277,
+          "ci_high": 0.7804,
+          "p_value": 0.0,
+          "log_hr": -0.35685,
+          "se_log_hr": 0.05556,
+          "c_index": 0.5993
+        }
+      },
+      "purity_ge20": {
+        "n": 2293,
+        "events": 1661,
+        "fixed_10": {
+          "n": 2293,
+          "events": 1661,
+          "n_exposed": 843,
+          "hr": 0.6786,
+          "ci_low": 0.6083,
+          "ci_high": 0.757,
+          "p_value": 0.0,
+          "log_hr": -0.38772,
+          "se_log_hr": 0.05576,
+          "c_index": 0.5994
+        },
+        "tumor_ancestry_calibrated": {
+          "n": 2293,
+          "events": 1661,
+          "n_exposed": 949,
+          "hr": 0.6966,
+          "ci_low": 0.6279,
+          "ci_high": 0.7729,
+          "p_value": 0.0,
+          "log_hr": -0.3615,
+          "se_log_hr": 0.05304,
+          "c_index": 0.5991
+        }
+      },
+      "prospective_ici_post_seq": {
+        "n": 2052,
+        "events": 1490,
+        "fixed_10": {
+          "n": 2052,
+          "events": 1490,
+          "n_exposed": 708,
+          "hr": 0.6261,
+          "ci_low": 0.5561,
+          "ci_high": 0.7049,
+          "p_value": 0.0,
+          "log_hr": -0.46824,
+          "se_log_hr": 0.06045,
+          "c_index": 0.6064
+        },
+        "tumor_ancestry_calibrated": {
+          "n": 2052,
+          "events": 1490,
+          "n_exposed": 802,
+          "hr": 0.653,
+          "ci_low": 0.5837,
+          "ci_high": 0.7304,
+          "p_value": 0.0,
+          "log_hr": -0.42625,
+          "se_log_hr": 0.05721,
+          "c_index": 0.6051
+        }
+      },
+      "nsclc_only": {
+        "n": 2103,
+        "events": 1564,
+        "fixed_10": {
+          "n": 2103,
+          "events": 1564,
+          "n_exposed": 705,
+          "hr": 0.6566,
+          "ci_low": 0.5874,
+          "ci_high": 0.734,
+          "p_value": 0.0,
+          "log_hr": -0.42061,
+          "se_log_hr": 0.05684,
+          "c_index": 0.5779
+        },
+        "tumor_ancestry_calibrated": {
+          "n": 2103,
+          "events": 1564,
+          "n_exposed": 747,
+          "hr": 0.6677,
+          "ci_low": 0.5986,
+          "ci_high": 0.7448,
+          "p_value": 0.0,
+          "log_hr": -0.40391,
+          "se_log_hr": 0.05577,
+          "c_index": 0.5777
+        }
+      },
+      "crc_mss_only": {
+        "n": 59,
+        "events": 48,
+        "fixed_10": {
+          "n": 59,
+          "events": 48,
+          "n_exposed": 19,
+          "hr": 1.5585,
+          "ci_low": 0.7564,
+          "ci_high": 3.211,
+          "p_value": 0.228945,
+          "log_hr": 0.44372,
+          "se_log_hr": 0.36882,
+          "c_index": 0.7368
+        },
+        "tumor_ancestry_calibrated": {
+          "n": 59,
+          "events": 48,
+          "n_exposed": 22,
+          "hr": 1.4839,
+          "ci_low": 0.7439,
+          "ci_high": 2.9602,
+          "p_value": 0.262654,
+          "log_hr": 0.39467,
+          "se_log_hr": 0.35234,
+          "c_index": 0.7341
+        }
+      }
+    },
+    "nri": {
+      "12m_all_anc_cal_vs_fixed10": {
+        "n": 2635,
+        "t_horizon_months": 12.0,
+        "n_reclassified_up": 113,
+        "n_reclassified_down": 3,
+        "p_event_overall": 0.462,
+        "nri_event": -0.0479,
+        "nri_nonevent": 0.0365,
+        "nri_total": -0.0114,
+        "ci_low": -0.0276,
+        "ci_high": 0.0052,
+        "p_value": 0.20905
+      },
+      "24m_all_anc_cal_vs_fixed10": {
+        "n": 2635,
+        "t_horizon_months": 24.0,
+        "n_reclassified_up": 113,
+        "n_reclassified_down": 3,
+        "p_event_overall": 0.645,
+        "nri_event": -0.0452,
+        "nri_nonevent": 0.0355,
+        "nri_total": -0.0097,
+        "ci_low": -0.0265,
+        "ci_high": 0.0079,
+        "p_value": 0.28332
+      },
+      "12m_noneur_anc_cal_vs_fixed10": {
+        "n": 580,
+        "t_horizon_months": 12.0,
+        "n_reclassified_up": 65,
+        "n_reclassified_down": 0,
+        "p_event_overall": 0.4369,
+        "nri_event": -0.1113,
+        "nri_nonevent": 0.1127,
+        "nri_total": 0.0014,
+        "ci_low": -0.0468,
+        "ci_high": 0.0567,
+        "p_value": 0.95958
+      },
+      "12m_all_tumor_cal_vs_fixed10": {
+        "n": 2635,
+        "t_horizon_months": 12.0,
+        "n_reclassified_up": 92,
+        "n_reclassified_down": 0,
+        "p_event_overall": 0.462,
+        "nri_event": -0.0413,
+        "nri_nonevent": 0.0295,
+        "nri_total": -0.0118,
+        "ci_low": -0.0259,
+        "ci_high": 0.0023,
+        "p_value": 0.11388
+      }
+    },
+    "dca_12m_all": {
+      "thresholds": [
+        0.1,
+        0.12,
+        0.15,
+        0.18,
+        0.2,
+        0.22,
+        0.25,
+        0.28,
+        0.3,
+        0.32,
+        0.35,
+        0.38,
+        0.4,
+        0.42,
+        0.45,
+        0.48,
+        0.5,
+        0.52,
+        0.55,
+        0.57,
+        0.6,
+        0.62,
+        0.65,
+        0.68,
+        0.7
+      ],
+      "treat_all": [
+        0.48666,
+        0.47499,
+        0.45646,
+        0.43657,
+        0.42249,
+        0.40768,
+        0.38399,
+        0.35832,
+        0.33999,
+        0.32057,
+        0.28922,
+        0.25482,
+        0.22998,
+        0.20343,
+        0.15998,
+        0.11152,
+        0.07598,
+        0.03748,
+        -0.02669,
+        -0.07444,
+        -0.15502,
+        -0.21582,
+        -0.32003,
+        -0.44378,
+        -0.54003
+      ],
+      "treat_none": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "fixed_10": [
+        0.19876,
+        0.19545,
+        0.19018,
+        0.18453,
+        0.18053,
+        0.17633,
+        0.1696,
+        0.1623,
+        0.1571,
+        0.15158,
+        0.14267,
+        0.1329,
+        0.12585,
+        0.1183,
+        0.10596,
+        0.09219,
+        0.0821,
+        0.07116,
+        0.05293,
+        0.03937,
+        0.01647,
+        -0.0008,
+        -0.0304,
+        -0.06556,
+        -0.0929
+      ],
+      "tumor_calibrated": [
+        0.21292,
+        0.20913,
+        0.20312,
+        0.19666,
+        0.19209,
+        0.18729,
+        0.1796,
+        0.17127,
+        0.16532,
+        0.15902,
+        0.14884,
+        0.13768,
+        0.12962,
+        0.12101,
+        0.10691,
+        0.09118,
+        0.07965,
+        0.06715,
+        0.04633,
+        0.03083,
+        0.00468,
+        -0.01505,
+        -0.04887,
+        -0.08903,
+        -0.12026
+      ],
+      "tumor_ancestry_calibrated": [
+        0.21639,
+        0.21253,
+        0.2064,
+        0.19981,
+        0.19515,
+        0.19025,
+        0.18241,
+        0.17391,
+        0.16784,
+        0.16141,
+        0.15103,
+        0.13965,
+        0.13142,
+        0.12263,
+        0.10825,
+        0.09221,
+        0.08044,
+        0.06769,
+        0.04645,
+        0.03064,
+        0.00397,
+        -0.01616,
+        -0.05066,
+        -0.09163,
+        -0.12349
+      ]
+    },
+    "dca_12m_noneur": {
+      "thresholds": [
+        0.1,
+        0.12,
+        0.15,
+        0.18,
+        0.2,
+        0.22,
+        0.25,
+        0.28,
+        0.3,
+        0.32,
+        0.35,
+        0.38,
+        0.4,
+        0.42,
+        0.45,
+        0.48,
+        0.5,
+        0.52,
+        0.55,
+        0.57,
+        0.6,
+        0.62,
+        0.65,
+        0.68,
+        0.7
+      ],
+      "treat_all": [
+        0.5146,
+        0.50357,
+        0.48604,
+        0.46724,
+        0.45392,
+        0.43992,
+        0.41752,
+        0.39325,
+        0.37591,
+        0.35756,
+        0.3279,
+        0.29538,
+        0.2719,
+        0.24679,
+        0.2057,
+        0.15988,
+        0.12628,
+        0.08987,
+        0.02919,
+        -0.01596,
+        -0.09216,
+        -0.14964,
+        -0.24818,
+        -0.3652,
+        -0.45621
+      ],
+      "treat_none": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "fixed_10": [
+        0.18401,
+        0.18129,
+        0.17698,
+        0.17235,
+        0.16908,
+        0.16563,
+        0.16012,
+        0.15415,
+        0.14988,
+        0.14536,
+        0.13807,
+        0.13006,
+        0.12429,
+        0.11811,
+        0.108,
+        0.09672,
+        0.08845,
+        0.07949,
+        0.06456,
+        0.05345,
+        0.0347,
+        0.02056,
+        -0.00369,
+        -0.03248,
+        -0.05488
+      ],
+      "tumor_calibrated": [
+        0.20667,
+        0.20353,
+        0.19854,
+        0.19319,
+        0.1894,
+        0.18541,
+        0.17904,
+        0.17213,
+        0.16719,
+        0.16197,
+        0.15353,
+        0.14427,
+        0.13759,
+        0.13044,
+        0.11875,
+        0.10571,
+        0.09614,
+        0.08578,
+        0.06851,
+        0.05566,
+        0.03397,
+        0.01761,
+        -0.01044,
+        -0.04375,
+        -0.06965
+      ],
+      "tumor_ancestry_calibrated": [
+        0.24192,
+        0.23797,
+        0.23171,
+        0.22498,
+        0.22022,
+        0.21521,
+        0.2072,
+        0.19852,
+        0.19232,
+        0.18576,
+        0.17515,
+        0.16352,
+        0.15512,
+        0.14614,
+        0.13145,
+        0.11506,
+        0.10304,
+        0.09002,
+        0.06832,
+        0.05217,
+        0.02492,
+        0.00436,
+        -0.03088,
+        -0.07273,
+        -0.10528
+      ]
+    },
+    "km_summary": {
+      "Overall": {
+        "fixed_10_high": {
+          "n": 908,
+          "events": 567,
+          "median_os_m": 21.38,
+          "os_12m_pct": 61.9,
+          "os_24m_pct": 47.1
+        },
+        "fixed_10_low": {
+          "n": 1727,
+          "events": 1339,
+          "median_os_m": 11.77,
+          "os_12m_pct": 49.6,
+          "os_24m_pct": 29.5
+        },
+        "cal_anc_high": {
+          "n": 1018,
+          "events": 646,
+          "median_os_m": 20.52,
+          "os_12m_pct": 60.4,
+          "os_24m_pct": 45.3
+        },
+        "cal_anc_low": {
+          "n": 1617,
+          "events": 1260,
+          "median_os_m": 11.77,
+          "os_12m_pct": 49.7,
+          "os_24m_pct": 29.4
+        }
+      },
+      "EUR": {
+        "fixed_10_high": {
+          "n": 732,
+          "events": 461,
+          "median_os_m": 20.94,
+          "os_12m_pct": 61.3,
+          "os_24m_pct": 46.8
+        },
+        "fixed_10_low": {
+          "n": 1323,
+          "events": 1038,
+          "median_os_m": 11.32,
+          "os_12m_pct": 48.6,
+          "os_24m_pct": 28.2
+        },
+        "cal_anc_high": {
+          "n": 777,
+          "events": 494,
+          "median_os_m": 20.52,
+          "os_12m_pct": 59.8,
+          "os_24m_pct": 45.5
+        },
+        "cal_anc_low": {
+          "n": 1278,
+          "events": 1005,
+          "median_os_m": 11.4,
+          "os_12m_pct": 49.0,
+          "os_24m_pct": 28.3
+        }
+      },
+      "Non-EUR": {
+        "fixed_10_high": {
+          "n": 176,
+          "events": 106,
+          "median_os_m": 22.16,
+          "os_12m_pct": 64.6,
+          "os_24m_pct": 48.5
+        },
+        "fixed_10_low": {
+          "n": 404,
+          "events": 301,
+          "median_os_m": 13.15,
+          "os_12m_pct": 52.7,
+          "os_24m_pct": 33.8
+        },
+        "cal_anc_high": {
+          "n": 241,
+          "events": 152,
+          "median_os_m": 20.95,
+          "os_12m_pct": 62.4,
+          "os_24m_pct": 44.8
+        },
+        "cal_anc_low": {
+          "n": 339,
+          "events": 255,
+          "median_os_m": 12.82,
+          "os_12m_pct": 52.0,
+          "os_24m_pct": 33.7
+        }
+      },
+      "EAS": {
+        "fixed_10_high": {
+          "n": 31,
+          "events": 18,
+          "median_os_m": 28.11,
+          "os_12m_pct": 68.6,
+          "os_24m_pct": 58.8
+        },
+        "fixed_10_low": {
+          "n": 124,
+          "events": 90,
+          "median_os_m": 13.87,
+          "os_12m_pct": 54.9,
+          "os_24m_pct": 33.3
+        },
+        "cal_anc_high": {
+          "n": 63,
+          "events": 41,
+          "median_os_m": 17.0,
+          "os_12m_pct": 61.5,
+          "os_24m_pct": 46.8
+        },
+        "cal_anc_low": {
+          "n": 92,
+          "events": 67,
+          "median_os_m": 13.87,
+          "os_12m_pct": 55.2,
+          "os_24m_pct": 32.8
+        }
+      },
+      "AFR": {
+        "fixed_10_high": {
+          "n": 51,
+          "events": 31,
+          "median_os_m": 21.21,
+          "os_12m_pct": 64.0,
+          "os_24m_pct": 44.6
+        },
+        "fixed_10_low": {
+          "n": 66,
+          "events": 50,
+          "median_os_m": 13.46,
+          "os_12m_pct": 53.8,
+          "os_24m_pct": 39.6
+        },
+        "cal_anc_high": {
+          "n": 57,
+          "events": 34,
+          "median_os_m": 21.21,
+          "os_12m_pct": 62.1,
+          "os_24m_pct": 44.9
+        },
+        "cal_anc_low": {
+          "n": 60,
+          "events": 47,
+          "median_os_m": 13.46,
+          "os_12m_pct": 54.5,
+          "os_24m_pct": 38.6
+        }
+      }
+    }
+  },
+  "track_b_non_msk_5cohorts": {
+    "scope_note": "The 5 external non-MSK cohorts lack genetic ancestry labels and specifically validate tumor-type- and assay-calibrated TMB utility (OS, PFS, ORR, ICI-vs-non-ICI interaction, NRI, DCA).",
+    "total_patients": 1551,
+    "total_ici": 968,
+    "total_non_ici": 583,
+    "per_cohort": {
+      "blca_iatlas_imvigor210_2017": {
+        "n_total": 347,
+        "n_ici": 347,
+        "n_non_ici": 0,
+        "n_with_tmb": 242,
+        "n_ici_with_tmb": 242,
+        "median_tmb": 7.38,
+        "cal_threshold_q80": 14.43,
+        "fixed10_ici_pct": 33.5,
+        "cal_ici_pct": 20.2,
+        "ici_os_fixed10": {
+          "n": 242,
+          "events": 159,
+          "n_exposed": 81,
+          "hr": 0.4676,
+          "ci_low": 0.3257,
+          "ci_high": 0.6712,
+          "p_value": 3.8e-05,
+          "log_hr": -0.76023,
+          "se_log_hr": 0.18444,
+          "c_index": 0.5791
+        },
+        "ici_os_calibrated": {
+          "n": 242,
+          "events": 159,
+          "n_exposed": 49,
+          "hr": 0.4793,
+          "ci_low": 0.3073,
+          "ci_high": 0.7475,
+          "p_value": 0.001184,
+          "log_hr": -0.73552,
+          "se_log_hr": 0.22682,
+          "c_index": 0.5547
+        },
+        "orr_fixed10": {
+          "rate_high_pct": 43.1,
+          "rate_low_pct": 15.5,
+          "n_high": 72,
+          "n_low": 142,
+          "or": 4.124,
+          "p_fisher": 2e-05
+        },
+        "orr_calibrated": {
+          "rate_high_pct": 47.6,
+          "rate_low_pct": 19.2,
+          "n_high": 42,
+          "n_low": 172,
+          "or": 3.829,
+          "p_fisher": 0.00029
+        }
+      },
+      "mel_iatlas_liu_2019": {
+        "n_total": 122,
+        "n_ici": 122,
+        "n_non_ici": 0,
+        "n_with_tmb": 122,
+        "n_ici_with_tmb": 122,
+        "median_tmb": 10.13,
+        "cal_threshold_q80": 24.0,
+        "fixed10_ici_pct": 50.0,
+        "cal_ici_pct": 20.5,
+        "ici_os_fixed10": {
+          "n": 122,
+          "events": 62,
+          "n_exposed": 61,
+          "hr": 0.5943,
+          "ci_low": 0.3593,
+          "ci_high": 0.9828,
+          "p_value": 0.042621,
+          "log_hr": -0.52043,
+          "se_log_hr": 0.2567,
+          "c_index": 0.568
+        },
+        "ici_os_calibrated": {
+          "n": 122,
+          "events": 62,
+          "n_exposed": 25,
+          "hr": 0.518,
+          "ci_low": 0.2502,
+          "ci_high": 1.0724,
+          "p_value": 0.076445,
+          "log_hr": -0.65787,
+          "se_log_hr": 0.37132,
+          "c_index": 0.5449
+        },
+        "ici_pfs_fixed10": {
+          "n": 122,
+          "events": 87,
+          "n_exposed": 61,
+          "hr": 0.7262,
+          "ci_low": 0.4765,
+          "ci_high": 1.1066,
+          "p_value": 0.136581,
+          "log_hr": -0.31998,
+          "se_log_hr": 0.21495,
+          "c_index": 0.5483
+        },
+        "ici_pfs_calibrated": {
+          "n": 122,
+          "events": 87,
+          "n_exposed": 25,
+          "hr": 0.8322,
+          "ci_low": 0.4852,
+          "ci_high": 1.4272,
+          "p_value": 0.504488,
+          "log_hr": -0.18369,
+          "se_log_hr": 0.27522,
+          "c_index": 0.5104
+        },
+        "orr_fixed10": {
+          "rate_high_pct": 49.2,
+          "rate_low_pct": 29.5,
+          "n_high": 61,
+          "n_low": 61,
+          "or": 2.312,
+          "p_fisher": 0.04097
+        },
+        "orr_calibrated": {
+          "rate_high_pct": 52.0,
+          "rate_low_pct": 36.1,
+          "n_high": 25,
+          "n_low": 97,
+          "or": 1.919,
+          "p_fisher": 0.17177
+        }
+      },
+      "mixed_allen_2018": {
+        "n_total": 249,
+        "n_ici": 249,
+        "n_non_ici": 0,
+        "n_with_tmb": 249,
+        "n_ici_with_tmb": 249,
+        "median_tmb": 7.73,
+        "cal_threshold_q80": 19.1,
+        "fixed10_ici_pct": 40.2,
+        "cal_ici_pct": 19.7,
+        "ici_os_fixed10": {
+          "n": 249,
+          "events": 125,
+          "n_exposed": 100,
+          "hr": 0.7118,
+          "ci_low": 0.4978,
+          "ci_high": 1.0177,
+          "p_value": 0.062385,
+          "log_hr": -0.33998,
+          "se_log_hr": 0.18244,
+          "c_index": 0.5573
+        },
+        "ici_os_calibrated": {
+          "n": 249,
+          "events": 125,
+          "n_exposed": 49,
+          "hr": 0.6742,
+          "ci_low": 0.4278,
+          "ci_high": 1.0624,
+          "p_value": 0.08933,
+          "log_hr": -0.39428,
+          "se_log_hr": 0.23207,
+          "c_index": 0.5492
+        },
+        "ici_pfs_fixed10": {
+          "n": 249,
+          "events": 72,
+          "n_exposed": 100,
+          "hr": 0.9155,
+          "ci_low": 0.5727,
+          "ci_high": 1.4635,
+          "p_value": 0.71212,
+          "log_hr": -0.08832,
+          "se_log_hr": 0.23936,
+          "c_index": 0.4515
+        },
+        "ici_pfs_calibrated": {
+          "n": 249,
+          "events": 72,
+          "n_exposed": 49,
+          "hr": 0.8898,
+          "ci_low": 0.5213,
+          "ci_high": 1.5187,
+          "p_value": 0.668527,
+          "log_hr": -0.1168,
+          "se_log_hr": 0.27278,
+          "c_index": 0.5195
+        },
+        "orr_fixed10": {
+          "rate_high_pct": 39.0,
+          "rate_low_pct": 20.8,
+          "n_high": 100,
+          "n_low": 149,
+          "or": 2.434,
+          "p_fisher": 0.00243
+        },
+        "orr_calibrated": {
+          "rate_high_pct": 49.0,
+          "rate_low_pct": 23.0,
+          "n_high": 49,
+          "n_low": 200,
+          "or": 3.214,
+          "p_fisher": 0.00061
+        }
+      },
+      "pog570_bcgsc_2020": {
+        "n_total": 570,
+        "n_ici": 76,
+        "n_non_ici": 494,
+        "n_with_tmb": 570,
+        "n_ici_with_tmb": 76,
+        "median_tmb": 1.73,
+        "cal_threshold_q80": 3.71,
+        "fixed10_ici_pct": 15.8,
+        "cal_ici_pct": 28.9,
+        "ici_os_fixed10": {
+          "n": 76,
+          "events": 63,
+          "n_exposed": 12,
+          "hr": 0.554,
+          "ci_low": 0.2543,
+          "ci_high": 1.2069,
+          "p_value": 0.137098,
+          "log_hr": -0.59067,
+          "se_log_hr": 0.39731,
+          "c_index": 0.5373
+        },
+        "ici_os_calibrated": {
+          "n": 76,
+          "events": 63,
+          "n_exposed": 22,
+          "hr": 1.0606,
+          "ci_low": 0.6136,
+          "ci_high": 1.8335,
+          "p_value": 0.833061,
+          "log_hr": 0.05886,
+          "se_log_hr": 0.27926,
+          "c_index": 0.4994
+        },
+        "orr_fixed10": {
+          "rate_high_pct": 33.3,
+          "rate_low_pct": 11.9,
+          "n_high": 9,
+          "n_low": 59,
+          "or": 3.714,
+          "p_fisher": 0.12039
+        },
+        "orr_calibrated": {
+          "rate_high_pct": 25.0,
+          "rate_low_pct": 11.5,
+          "n_high": 16,
+          "n_low": 52,
+          "or": 2.556,
+          "p_fisher": 0.22928
+        },
+        "interaction_os_fixed10": {
+          "non_ici_hr": 0.7686,
+          "non_ici_p": 0.387329,
+          "rhr_interaction": 0.7351,
+          "rhr_ci_low": 0.2788,
+          "rhr_ci_high": 1.938,
+          "p_interaction": 0.533745
+        },
+        "interaction_os_calibrated": {
+          "non_ici_hr": 1.1747,
+          "non_ici_p": 0.223418,
+          "rhr_interaction": 0.9259,
+          "rhr_ci_low": 0.5092,
+          "rhr_ci_high": 1.6837,
+          "p_interaction": 0.800865
+        }
+      },
+      "rcc_iatlas_immotion150_2018": {
+        "n_total": 263,
+        "n_ici": 174,
+        "n_non_ici": 89,
+        "n_with_tmb": 158,
+        "n_ici_with_tmb": 106,
+        "median_tmb": 8.72,
+        "cal_threshold_q80": 24.83,
+        "fixed10_ici_pct": 43.4,
+        "cal_ici_pct": 21.7,
+        "ici_pfs_fixed10": {
+          "n": 106,
+          "events": 63,
+          "n_exposed": 46,
+          "hr": 0.9108,
+          "ci_low": 0.555,
+          "ci_high": 1.4948,
+          "p_value": 0.711736,
+          "log_hr": -0.0934,
+          "se_log_hr": 0.25275,
+          "c_index": 0.5134
+        },
+        "ici_pfs_calibrated": {
+          "n": 106,
+          "events": 63,
+          "n_exposed": 23,
+          "hr": 0.7432,
+          "ci_low": 0.3988,
+          "ci_high": 1.3851,
+          "p_value": 0.350186,
+          "log_hr": -0.29674,
+          "se_log_hr": 0.31763,
+          "c_index": 0.5338
+        },
+        "orr_fixed10": {
+          "rate_high_pct": 31.1,
+          "rate_low_pct": 28.1,
+          "n_high": 45,
+          "n_low": 57,
+          "or": 1.157,
+          "p_fisher": 0.82777
+        },
+        "orr_calibrated": {
+          "rate_high_pct": 31.8,
+          "rate_low_pct": 28.7,
+          "n_high": 22,
+          "n_low": 80,
+          "or": 1.157,
+          "p_fisher": 0.7955
+        },
+        "interaction_pfs_fixed10": {
+          "sunitinib_hr": 0.9932,
+          "sunitinib_p": 0.985744,
+          "rhr_interaction": 0.942,
+          "rhr_ci_low": 0.4028,
+          "rhr_ci_high": 2.2032,
+          "p_interaction": 0.890463
+        },
+        "interaction_pfs_calibrated": {
+          "sunitinib_hr": 1.4643,
+          "sunitinib_p": 0.43967,
+          "rhr_interaction": 0.5488,
+          "rhr_ci_low": 0.1825,
+          "rhr_ci_high": 1.6501,
+          "p_interaction": 0.285385
+        }
+      }
+    },
+    "pooled_ici_os": {
+      "n": 689,
+      "events": 409,
+      "fixed_10": {
+        "n": 689,
+        "events": 409,
+        "n_exposed": 254,
+        "hr": 0.5648,
+        "ci_low": 0.4551,
+        "ci_high": 0.7009,
+        "p_value": 0.0,
+        "log_hr": -0.57125,
+        "se_log_hr": 0.11017,
+        "c_index": 0.6307
+      },
+      "tumor_assay_calibrated": {
+        "n": 689,
+        "events": 409,
+        "n_exposed": 145,
+        "hr": 0.612,
+        "ci_low": 0.4744,
+        "ci_high": 0.7895,
+        "p_value": 0.000157,
+        "log_hr": -0.49098,
+        "se_log_hr": 0.12992,
+        "c_index": 0.6187
+      },
+      "nri_12m": {
+        "n": 689,
+        "t_horizon_months": 12.0,
+        "n_reclassified_up": 13,
+        "n_reclassified_down": 122,
+        "p_event_overall": 0.4149,
+        "nri_event": 0.1377,
+        "nri_nonevent": -0.1727,
+        "nri_total": -0.035,
+        "ci_low": -0.0894,
+        "ci_high": 0.0331,
+        "p_value": 0.27818
+      },
+      "nri_24m": {
+        "n": 689,
+        "t_horizon_months": 24.0,
+        "n_reclassified_up": 13,
+        "n_reclassified_down": 122,
+        "p_event_overall": 0.5879,
+        "nri_event": 0.1275,
+        "nri_nonevent": -0.2021,
+        "nri_total": -0.0746,
+        "ci_low": -0.1438,
+        "ci_high": -0.0038,
+        "p_value": 0.05458
+      },
+      "dca_12m": {
+        "thresholds": [
+          0.1,
+          0.12,
+          0.15,
+          0.18,
+          0.2,
+          0.22,
+          0.25,
+          0.28,
+          0.3,
+          0.32,
+          0.35,
+          0.38,
+          0.4,
+          0.42,
+          0.45,
+          0.48,
+          0.5,
+          0.52,
+          0.55,
+          0.57,
+          0.6,
+          0.62,
+          0.65,
+          0.68,
+          0.7
+        ],
+        "treat_all": [
+          0.53897,
+          0.52849,
+          0.51185,
+          0.49399,
+          0.48134,
+          0.46804,
+          0.44676,
+          0.42371,
+          0.40724,
+          0.38981,
+          0.36165,
+          0.33076,
+          0.30845,
+          0.2846,
+          0.24558,
+          0.20206,
+          0.17014,
+          0.13556,
+          0.07793,
+          0.03505,
+          -0.03733,
+          -0.09192,
+          -0.18551,
+          -0.29666,
+          -0.3831
+        ],
+        "treat_none": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "fixed_10": [
+          0.24731,
+          0.24456,
+          0.24018,
+          0.23548,
+          0.23215,
+          0.22865,
+          0.22305,
+          0.21698,
+          0.21265,
+          0.20806,
+          0.20065,
+          0.19252,
+          0.18665,
+          0.18037,
+          0.1701,
+          0.15865,
+          0.15025,
+          0.14115,
+          0.12598,
+          0.11469,
+          0.09564,
+          0.08128,
+          0.05664,
+          0.02739,
+          0.00464
+        ],
+        "tumor_assay_calibrated": [
+          0.15263,
+          0.15132,
+          0.14923,
+          0.14699,
+          0.14541,
+          0.14374,
+          0.14107,
+          0.13818,
+          0.13612,
+          0.13393,
+          0.1304,
+          0.12652,
+          0.12373,
+          0.12074,
+          0.11584,
+          0.11038,
+          0.10638,
+          0.10205,
+          0.09482,
+          0.08944,
+          0.08036,
+          0.07352,
+          0.06178,
+          0.04784,
+          0.037
+        ]
+      }
+    },
+    "pooled_ici_orr": {
+      "fixed_10": {
+        "n": 506,
+        "n_high": 187,
+        "n_low": 319,
+        "resp_high_pct": 41.7,
+        "resp_low_pct": 19.7,
+        "adjusted_or": 2.576,
+        "ci_low": 1.707,
+        "ci_high": 3.888,
+        "p_value": 7e-06
+      },
+      "tumor_assay_calibrated": {
+        "n": 506,
+        "n_high": 105,
+        "n_low": 401,
+        "resp_high_pct": 41.9,
+        "resp_low_pct": 24.2,
+        "adjusted_or": 2.361,
+        "ci_low": 1.49,
+        "ci_high": 3.742,
+        "p_value": 0.000254
+      }
+    },
+    "pooled_orr_definition": "RECIST complete or partial response in IMvigor210, Liu melanoma, IMmotion150, and POG570. Allen clinical benefit was not pooled."
+  },
+  "pcawg_deduplication_audit": {
+    "total_raw_samples": 2922,
+    "unique_patients_raw": 2583,
+    "us_tcga_target_overlaps_removed": 807,
+    "deduplicated_non_us_samples": 2115,
+    "deduplicated_non_us_patients": 1782,
+    "by_ancestry_non_us": {
+      "AFR": {
+        "n_samples": 17,
+        "median_tmb": 1.03,
+        "iqr_low": 0.53,
+        "iqr_high": 1.37,
+        "tmb_ge10_pct": 0.0
+      },
+      "AMR": {
+        "n_samples": 8,
+        "median_tmb": 1.15,
+        "iqr_low": 0.57,
+        "iqr_high": 5.8,
+        "tmb_ge10_pct": 25.0
+      },
+      "ASN": {
+        "n_samples": 361,
+        "median_tmb": 2.13,
+        "iqr_low": 1.3,
+        "iqr_high": 2.97,
+        "tmb_ge10_pct": 0.83
+      },
+      "EUR": {
+        "n_samples": 1340,
+        "median_tmb": 1.08,
+        "iqr_low": 0.53,
+        "iqr_high": 2.13,
+        "tmb_ge10_pct": 3.66
+      },
+      "SAN": {
+        "n_samples": 31,
+        "median_tmb": 2.07,
+        "iqr_low": 1.28,
+        "iqr_high": 2.83,
+        "tmb_ge10_pct": 0.0
+      }
+    }
+  }
+}
